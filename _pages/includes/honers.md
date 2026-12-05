@@ -1,7 +1,4 @@
-
-<span id="honors-and-awards"></span>
-
-# 🎖 Honors and Awards
+## Honors and Awards {#honors-and-awards}
 - <p style="margin: 0; line-height: 1.2;">
   2023<strong> China Scholarship Council (CSC) Scholarship</strong> <br>
   <span style="font-size: 90%;">China Scholarship Council</span>

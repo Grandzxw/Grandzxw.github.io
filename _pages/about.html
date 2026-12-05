@@ -1,0 +1,26 @@
+---
+layout: home
+permalink: /
+redirect_from:
+  - /about/
+  - /about.html
+---
+
+<section class="home-section introduction" id="about-me" aria-labelledby="about-title" tabindex="-1">
+  <h2 id="about-title">About Me</h2>
+  {% capture intro %}{% include_relative includes/intro.md %}{% endcapture %}
+  {{ intro | markdownify }}
+</section>
+
+{% include home-news.html %}
+
+{% include home-publications.html %}
+
+{% capture background %}{% include_relative includes/others.md %}{% endcapture %}
+{{ background | markdownify }}
+
+{% capture honors %}{% include_relative includes/honers.md %}{% endcapture %}
+{{ honors | markdownify }}
+
+{% capture academic_services %}{% include_relative includes/academic-services.md %}{% endcapture %}
+{{ academic_services | markdownify }}

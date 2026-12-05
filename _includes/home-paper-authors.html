@@ -1,0 +1,8 @@
+{{ include.paper.authors
+  | escape
+  | replace: 'Xiongwei Zhao', '<strong>Xiongwei Zhao</strong>'
+  | replace: 'Xiongwei Zhao</strong>* (Project Lead)', 'Xiongwei Zhao* (Project Lead)</strong>'
+  | replace: 'Xiongwei Zhao</strong>*', 'Xiongwei Zhao*</strong>'
+  | replace: 'Xiongwei Zhao</strong> (Core Author)', 'Xiongwei Zhao (Core Author)</strong>'
+  | replace: '*', '<sup>*</sup>'
+  | replace: '†', '<sup>†</sup>' }}

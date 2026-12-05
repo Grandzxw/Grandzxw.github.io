@@ -6,17 +6,20 @@ main:
   - title: "News"
     url: "#news"
 
+  - title: "Selected Research"
+    url: "#selected-research"
+
   - title: "Publications"
     url: "#publications"
 
-  - title: "Honors and Awards"
-    url: "#honors-and-awards"
+  - title: "Work Experience"
+    url: "#working-experience"
 
-  - title: "Educations"
+  - title: "Education"
     url: "#educations"
 
-  - title: "Working Experience"
-    url: "#working-experience"
+  - title: "Honors and Awards"
+    url: "#honors-and-awards"
 
   - title: "Academic Services"
     url: "#academic-services"

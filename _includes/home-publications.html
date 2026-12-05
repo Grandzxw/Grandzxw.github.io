@@ -1,0 +1,76 @@
+{% assign topics = site.data.publications %}
+{% assign all_papers = '' | split: ',' %}
+{% for topic in topics %}
+  {% assign all_papers = all_papers | concat: topic.papers %}
+{% endfor %}
+{% assign selected_papers = all_papers | where_exp: 'paper', 'paper.selected_order != nil' | sort: 'selected_order' %}
+
+<section class="home-section selected-research" id="selected-research" aria-labelledby="selected-research-title">
+  <span id="research-highlights"></span>
+  <h2 id="selected-research-title">Selected Research</h2>
+  <p class="publication-note">* Equal contribution · † Corresponding author</p>
+  <div class="selected-papers">
+    {% for paper in selected_papers %}
+      <article class="selected-paper">
+        {% if paper.image %}
+          <a class="selected-figure" href="{{ paper.image | relative_url }}" aria-label="View figure for {{ paper.title | escape }}"
+            {% if paper.image_attribution %}itemscope itemtype="https://schema.org/ImageObject"{% endif %}>
+            <img src="{{ paper.image | relative_url }}" alt="{{ paper.image_alt | escape }}" loading="lazy" decoding="async"
+              {% if paper.widen_thumbnail %}class="widened-thumbnail"{% endif %}
+              {% if paper.image_attribution %}itemprop="contentUrl"{% endif %}>
+            {% if paper.image_attribution %}
+              <meta itemprop="creditText" content="{{ paper.image_attribution | escape }}">
+              {% if paper.image_license_url %}
+                <link itemprop="license" href="{{ paper.image_license_url | escape }}">
+              {% endif %}
+              <link itemprop="url" href="{{ paper.image_source | escape }}">
+            {% endif %}
+          </a>
+        {% else %}
+          <div class="selected-figure figure-pending">Figure pending</div>
+        {% endif %}
+        <div class="selected-paper-details">
+          <h3>{% if paper.url %}<a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
+          <p class="paper-authors">{% include home-paper-authors.html paper=paper %}</p>
+          <p class="selected-paper-venue">
+            {% if paper.venue %}{{ paper.venue | escape }} ({{ paper.venue_short | escape }}){% else %}{{ paper.venue_short | escape }}{% endif %}
+          </p>
+          {% include home-paper-links.html paper=paper selected=true %}
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="home-section" id="publications" aria-labelledby="publications-title">
+  <h2 id="publications-title">Publications</h2>
+  <p class="publication-note">* Equal contribution · † or # Corresponding author</p>
+  <div class="publication-filters" role="group" aria-label="Filter publications by research area" hidden>
+    <button type="button" data-topic="all" aria-pressed="true" aria-controls="publication-list">All</button>
+    {% for topic in topics %}
+      <button type="button" data-topic="{{ topic.name | slugify }}" aria-pressed="false" aria-controls="publication-list">{{ topic.name | escape }}</button>
+    {% endfor %}
+  </div>
+  <p class="sr-only" role="status" data-publication-status></p>
+
+  <div id="publication-list">
+    {% for topic in topics %}
+      <section class="publication-topic" data-publication-topic="{{ topic.name | slugify }}">
+        <h3>{{ topic.name | escape }}</h3>
+        <ul class="paper-list">
+          {% for paper in topic.papers %}
+            <li class="paper">
+              <h4>{% if paper.url %}<a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h4>
+              <p class="paper-authors">{% include home-paper-authors.html paper=paper %}</p>
+              <p class="paper-venue">
+                {% if paper.venue %}{{ paper.venue | escape }} <span>({{ paper.venue_short | escape }})</span>
+                {% else %}<span>{{ paper.venue_short | escape }}</span>{% endif %}
+              </p>
+              {% include home-paper-links.html paper=paper %}
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endfor %}
+  </div>
+</section>
