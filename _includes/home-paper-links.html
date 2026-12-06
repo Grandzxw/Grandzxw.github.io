@@ -1,9 +1,5 @@
 {% assign resources = include.paper %}
-{% assign code_url = resources.code %}
-{% if include.selected %}
-  {% assign code_url = code_url | default: resources.repository %}
-{% endif %}
-{% if resources.pdf or resources.project or code_url or resources.models or resources.stars %}
+{% if resources.pdf or resources.project or resources.code or resources.models %}
   <div class="paper-links">
     {% if resources.pdf %}
       {% if include.selected and resources.pdf == resources.url and resources.pdf contains 'ieeexplore.ieee.org' %}
@@ -13,18 +9,7 @@
       {% endif %}
     {% endif %}
     {% if resources.project %}<a href="{{ resources.project | escape }}">Project</a>{% endif %}
-    {% if code_url %}
-      <a class="paper-code" href="{{ code_url | escape }}">
-        Code{% if include.selected and resources.stars %}
-          <img src="{{ resources.stars | replace: 'label=Code+Stars', 'label=Stars' | escape }}" alt="GitHub stars" loading="lazy" decoding="async" height="20">
-        {% endif %}
-      </a>
-    {% endif %}
+    {% if resources.code %}<a href="{{ resources.code | escape }}">Code</a>{% endif %}
     {% if resources.models %}<a href="{{ resources.models | escape }}">Models</a>{% endif %}
-    {% if resources.stars and include.selected != true %}
-      <a class="star-badge" href="{{ resources.repository | escape }}" aria-label="GitHub stars for {{ resources.title | escape }}">
-        <img src="{{ resources.stars | escape }}" alt="GitHub stars" loading="lazy" decoding="async" height="20">
-      </a>
-    {% endif %}
   </div>
 {% endif %}

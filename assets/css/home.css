@@ -275,10 +275,7 @@ h2 { font-size: clamp(1.45rem, 2.5vw, 1.85rem); letter-spacing: -0.035em; }
   text-decoration: none;
 }
 .selected-paper .paper-links a:hover { background: var(--tint); text-decoration: underline; }
-.selected-paper .paper-code { display: inline-flex; align-items: center; gap: 0.4rem; }
-.selected-paper .paper-code img { display: block; width: auto; height: 1.1rem; }
 
-.star-badge img { display: block; max-width: 100%; }
 .publication-note { margin: 0 0 0.8rem; color: var(--muted); font-size: 0.875rem; }
 
 .publication-filters { margin-bottom: 1.25rem; }
