@@ -1,5 +1,17 @@
 - name: "World Models"
   papers:
+    - title: "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot"
+      url: "https://arxiv.org/abs/2612.18668"
+      authors: "Xiongwei Zhao (First Author & Core Author), Zihao Mao (Core Author), Jiyuan Wang (Core Author), Peng Gao (Core Author), Yiming Wang (Core Author), Daqin Luo, Chen Liao, Wenhao Li, Xiao Ren, Baiyu Pan (Project Lead), Jichao Jiao, Yu Zheng"
+      venue_short: "UBTECH Robotics Technical Report (arXiv 2026)"
+      pdf: "https://arxiv.org/pdf/2612.18668"
+      project: "https://thinkercosmos.ubtrobot.com/thinker-rsi/"
+      selected_order: 0
+      image: "images/thinker-rsi-architecture.png"
+      image_alt: "Thinker-RSI connects reasoning, skill selection and real-time control. Execution feedback improves both task strategies and robot policies."
+      image_source: "https://arxiv.org/html/2612.18668v2#S1.F1"
+      image_attribution: "Thinker Team, UBTECH Robotics, Figure 1"
+      image_license_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     - title: "CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting"
       authors: "Jingliang He*, Xiongwei Zhao* (Project Lead), Hanye Li, Jinwen Xie, Zihao Zhang, Baiyu Pan, Yiming Ma, Yanqun Tang†, Xu Zhu†"
       venue: "The 41st Annual AAAI Conference on Artificial Intelligence"
