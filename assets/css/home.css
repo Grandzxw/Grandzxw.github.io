@@ -200,6 +200,9 @@ h2 { font-size: clamp(1.45rem, 2.5vw, 1.85rem); letter-spacing: -0.035em; }
 .news-celebration { margin-inline-end: 0.15rem; white-space: nowrap; }
 .news-list strong { color: #be2026; }
 
+.selected-group + .selected-group { margin-top: 1.65rem; }
+.selected-group h3 { margin-bottom: 0.65rem; }
+
 .selected-papers {
   display: grid;
   gap: 0.9rem;
@@ -255,9 +258,9 @@ h2 { font-size: clamp(1.45rem, 2.5vw, 1.85rem); letter-spacing: -0.035em; }
   background: var(--surface);
 }
 
-.selected-paper h3 { font-size: 1.1rem; }
-.selected-paper h3 a, .paper h4 a { color: var(--ink); text-decoration: none; }
-.selected-paper h3 a:hover, .paper h4 a:hover { color: var(--link); text-decoration: underline; }
+.selected-paper h4 { font-size: 1.1rem; }
+.selected-paper h4 a, .paper h4 a { color: var(--ink); text-decoration: none; }
+.selected-paper h4 a:hover, .paper h4 a:hover { color: var(--link); text-decoration: underline; }
 .selected-paper p { margin: 0; font-size: 0.9375rem; line-height: 1.45; }
 .selected-paper .paper-authors { color: var(--muted); }
 .paper-authors strong { color: var(--ink); }
@@ -300,7 +303,7 @@ h2 { font-size: clamp(1.45rem, 2.5vw, 1.85rem); letter-spacing: -0.035em; }
 }
 
 .publication-topic:not([hidden]) + .publication-topic:not([hidden]) { margin-top: 1.45rem; }
-.publication-topic h3 { font-size: 1.125rem; color: var(--accent); }
+.selected-group h3, .publication-topic h3 { font-size: 1.125rem; color: var(--accent); }
 .paper-list { margin: 0; padding: 0; list-style: none; }
 .paper { padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
 .paper h4 { font-size: 1rem; line-height: 1.4; }

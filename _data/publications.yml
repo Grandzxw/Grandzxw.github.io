@@ -6,6 +6,7 @@
       venue_short: "UBTECH Robotics Technical Report (arXiv 2026)"
       pdf: "https://arxiv.org/pdf/2612.18668"
       project: "https://thinkercosmos.ubtrobot.com/thinker-rsi/"
+      selected_group: "Technical Reports"
       selected_order: 0
       image: "images/thinker-rsi-architecture.png"
       image_alt: "Thinker-RSI connects reasoning, skill selection and real-time control. Execution feedback improves both task strategies and robot policies."
@@ -27,6 +28,7 @@
       project: "https://thinkercosmos.ubtrobot.com/thinker-wm"
       code: "https://github.com/UBTECH-Robot/Thinker-WM"
       models: "https://huggingface.co/UBTECH-Robotics/Thinker-WM"
+      selected_group: "Technical Reports"
       selected_order: 2
       image: "images/thinker-wm-teaser.jpg"
       image_alt: "Thinker-WM multimodal training data, unified transformer architecture, and predicted video, depth, and action."
