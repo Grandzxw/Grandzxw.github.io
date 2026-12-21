@@ -14,9 +14,12 @@
       image_attribution: "Thinker Team, UBTECH Robotics, Figure 1"
       image_license_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     - title: "CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting"
+      url: "https://arxiv.org/abs/2612.29959"
       authors: "Jingliang He*, Xiongwei Zhao* (Project Lead), Hanye Li, Jinwen Xie, Zihao Zhang, Baiyu Pan, Yiming Ma, Yanqun Tang†, Xu Zhu†"
       venue: "The 41st Annual AAAI Conference on Artificial Intelligence"
       venue_short: "AAAI 2027"
+      pdf: "https://arxiv.org/pdf/2612.29959"
+      code: "https://github.com/hejliang5/CoWM-Forecast"
       selected_order: 1
       image: "images/cowm-forecast.png"
       image_alt: "CoWM-Forecast architecture showing CoTokenizer occupancy tokenization and CoFormer collaborative forecasting."
